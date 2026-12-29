@@ -271,8 +271,11 @@
             padding: var(--space-3);
             display: flex;
             flex-direction: column;
+            justify-content: stretch;
             gap: var(--space-2);
         }
+
+        .stat-item { flex: 1; }
 
         .stat-item {
             background: var(--bg-muted);
@@ -368,7 +371,7 @@
         }
 
         .cert-card {
-            padding: var(--space-3);
+            padding: var(--space-2);
             text-align: center;
             display: flex;
             flex-direction: column;
@@ -376,9 +379,10 @@
             gap: var(--space-1);
         }
 
-        .cert-logo { width: 64px; height: 64px; }
+        .cert-logo { width: 48px; height: 48px; }
         .cert-logo svg { width: 100%; height: 100%; }
-        .cert-card h3 { font-size: 18px; margin-top: var(--space-1); }
+        .cert-card h3 { font-size: 16px; margin: 0; }
+        #certifications .card-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
 
         .contact-grid {
             display: grid;
@@ -469,7 +473,7 @@
             .section-header h2 { font-size: 24px; }
             .stats-card {
                 display: grid;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: var(--space-1);
                 padding: 0;
                 background: transparent;
@@ -540,10 +544,6 @@
                     <div class="stat-item">
                         <h3>10+</h3>
                         <p>Years of L&amp;D Experience</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>8</h3>
-                        <p>Professional Certifications</p>
                     </div>
                     <div class="stat-item">
                         <h3>500+</h3>
@@ -731,7 +731,6 @@
         <section class="panel" id="certifications" hidden>
             <div class="section-header">
                 <h2>Certifications &amp; Credentials</h2>
-                <p>Continuously expanding expertise through professional development and certification</p>
             </div>
             <div class="card-grid">
 <div class="cert-card">
@@ -744,24 +743,8 @@
                             <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
                         </svg>
                     </div>
-                    <h3>Google Educator Level 1</h3>
+                    <h3>Google Certified Educator Level 2</h3>
                     <p>Google for Education</p>
-                    <span class="cert-badge">Certified</span>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-logo">
-                        <!-- Google Logo SVG -->
-                        <svg viewBox="0 0 48 48">
-                            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                        </svg>
-                    </div>
-                    <h3>Google Educator Level 2</h3>
-                    <p>Google for Education</p>
-                    <span class="cert-badge">Certified</span>
                 </div>
 
                 <div class="cert-card">
@@ -773,9 +756,8 @@
                             <path fill="#FF9900" d="M45.824 30.72c-.688-.88-4.544-.416-6.272-.208-.528.064-.608-.4-.128-.736 3.072-2.16 8.112-1.536 8.704-.816.592.736-.16 5.792-3.04 8.208-.448.368-.864.176-.672-.32.656-1.632 2.096-5.248 1.408-6.128z"/>
                         </svg>
                     </div>
-                    <h3>AWS Cloud Practitioner</h3>
+                    <h3>AWS Certified Cloud Practitioner</h3>
                     <p>Amazon Web Services</p>
-                    <span class="cert-badge">Certified</span>
                 </div>
 
                 <div class="cert-card">
@@ -787,7 +769,6 @@
                     </div>
                     <h3>Apple Teacher</h3>
                     <p>Apple Education</p>
-                    <span class="cert-badge">Certified</span>
                 </div>
 
                 <div class="cert-card">
@@ -800,7 +781,6 @@
                     </div>
                     <h3>PLTW Launch Educator</h3>
                     <p>Project Lead The Way</p>
-                    <span class="cert-badge">Certified</span>
                 </div>
 
                 <div class="cert-card">
@@ -814,42 +794,9 @@
                     </div>
                     <h3>ESL Supplemental</h3>
                     <p>Texas Education Agency</p>
-                    <span class="cert-badge">Certified</span>
                 </div>
 
-                <div class="cert-card">
-                    <div class="cert-logo">
-                        <!-- Google Logo SVG -->
-                        <svg viewBox="0 0 48 48">
-                            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-                            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-                            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-                            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-                        </svg>
-                    </div>
-                    <h3>Google Project Management</h3>
-                    <p>Coursera</p>
-                    <span class="cert-badge">In Progress</span>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-logo">
-                        <!-- PMI Logo SVG -->
-                        <svg viewBox="0 0 48 48">
-                            <rect x="2" y="2" width="44" height="44" rx="6" fill="#0077B5"/>
-                            <path fill="#FFFFFF" d="M10 14h6c3 0 5 1.5 5 4.5S19 23 16 23h-3v7h-3V14zm3 6.5h3c1.38 0 2-.75 2-2s-.62-2-2-2h-3v4zM23 14h3l3 11 3-11h3v16h-2.5V19l-2.75 11h-2L25.5 19v11H23V14z"/>
-                            <path fill="#FFC107" d="M37 34h3v4h-3z"/>
-                        </svg>
-                    </div>
-                    <h3>CAPM</h3>
-                    <p>PMI</p>
-                    <span class="cert-badge">Upcoming</span>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="panel" id="contact" hidden>
+                <section class="panel" id="contact" hidden>
             <div class="section-header">
                 <h2>Let's Connect</h2>
                 <p>Open to opportunities in corporate training, instructional design, consulting, and L&amp;D roles</p>
